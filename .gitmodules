@@ -1,0 +1,3 @@
+[submodule "crud-ui"]
+	path = crud-ui
+	url = https://github.com/guojing97/fullstack-test.git
